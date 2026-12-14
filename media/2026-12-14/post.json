@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-14",
+  "slides": [
+    {
+      "tag": "01 / SẾP GIAO VIỆC",
+      "top": [
+        "TỪ NAY DÙNG AI",
+        "NHÉ EM!"
+      ],
+      "bottom": [
+        "VIỆC 3 NGÀY",
+        "XONG TRONG 30 PHÚT"
+      ],
+      "mood": "happy"
+    },
+    {
+      "tag": "02 / DEV TỰ TIN",
+      "top": [
+        "DẠ, CHUYỆN NHỎ!"
+      ],
+      "bottom": [
+        "AI VIẾT CODE",
+        "TRONG 30 GIÂY"
+      ],
+      "mood": "happy"
+    },
+    {
+      "tag": "03 / 30 PHÚT SAU",
+      "top": [
+        "AI: ĐÃ SỬA LỖI"
+      ],
+      "bottom": [
+        "DEV: THẾ 17 LỖI",
+        "MỚI LÀ CỦA AI?"
+      ],
+      "mood": "panic"
+    },
+    {
+      "tag": "04 / CUỐI NGÀY",
+      "top": [
+        "SẾP: XONG CHƯA?"
+      ],
+      "bottom": [
+        "EM ĐANG DEBUG",
+        "CÁI AI DÙNG ĐỂ",
+        "DEBUG..."
+      ],
+      "mood": "tired"
+    }
+  ],
+  "caption": "Sếp bảo dùng AI để tiết kiệm thời gian. Và rồi tôi dành cả ngày để debug code của AI. 💀 Anh em có gặp cảnh này không? #ChaoIT #DanIT #VibeCoding #AI #LapTrinh"
+}
