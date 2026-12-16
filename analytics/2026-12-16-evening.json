@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-16",
+  "observed_at": "2026-12-16T22:19:07+07:00",
+  "source": "Metricool",
+  "publication_today": "unverified_no_record",
+  "publication_yesterday": "unverified_no_record",
+  "posts": [
+    {
+      "date": "2026-12-14",
+      "url": "https://www.tiktok.com/@chaoit.vn/video/7719178154069232904",
+      "status": "PUBLISHED",
+      "format": "PHOTO",
+      "views_reported": 6,
+      "likes_reported": 2,
+      "comments_reported": 0,
+      "shares_reported": 0,
+      "share_view_reported": 0,
+      "full_watch_rate": null,
+      "average_watch_seconds": null,
+      "saves": null,
+      "quality": "potentially stale; manual observation Dec 15 showed 6 likes and 1 comment"
+    }
+  ],
+  "account": {
+    "followers": 62,
+    "followers_date": "2026-12-13",
+    "account_likes_reported": 1575,
+    "account_likes_date": "2026-12-13",
+    "today_metrics": "unverified zero placeholders",
+    "today_followers": null
+  },
+  "comparison": "Morning and previous snapshots returned 404; same reported post metrics as previous chat, no verified change",
+  "recommendation": "Check production task run and media transfer, prepare quality carousel about keyboard hygiene, verify commercial disclosure and affiliate link permissions before promotion",
+  "affiliate": "No new verified data",
+  "public_verification": "TikTok blocked automated web access"
+}
