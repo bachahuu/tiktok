@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-17",
+  "observed_at": "2026-12-17T14:18:24.448Z",
+  "source": "Metricool planner and account analytics",
+  "publication_before_catchup": {
+    "last_confirmed": "2026-12-14",
+    "unverified_days": [
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17"
+    ]
+  },
+  "workflow_fix": {
+    "morning_resumed": true,
+    "email_removed": true,
+    "media": "Original Noto Sans Unicode JPEG 1080x1920; 3 styles; visual QA using contact sheets"
+  },
+  "catchup_posts": [
+    {
+      "id": 472914839,
+      "title": "Code sạch, bàn phím thì sao?",
+      "time": "2026-12-17T22:00:00",
+      "timezone": "Asia/Bangkok",
+      "format": "PHOTO",
+      "media_count": 3,
+      "auto_publish": true,
+      "status": "PENDING",
+      "public_url": null,
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=8882808&openWithPostUuid=2429298639080997528"
+    },
+    {
+      "id": 472915217,
+      "title": "Bug xuất hiện? Đừng sửa bừa.",
+      "time": "2026-12-17T22:45:00",
+      "timezone": "Asia/Bangkok",
+      "format": "PHOTO",
+      "media_count": 3,
+      "auto_publish": true,
+      "status": "PENDING",
+      "public_url": null,
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=8882808&openWithPostUuid=8450226432395396331"
+    },
+    {
+      "id": 472915352,
+      "title": "Họp nhanh 5 phút thôi",
+      "time": "2026-12-17T23:30:00",
+      "timezone": "Asia/Bangkok",
+      "format": "PHOTO",
+      "media_count": 3,
+      "auto_publish": true,
+      "status": "PENDING",
+      "public_url": null,
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=8882808&openWithPostUuid=540951610510953890"
+    }
+  ],
+  "media_commit": "8e5d204029973456c98698e196ac19756d71b912",
+  "affiliate": "organic only, no affiliate link; no new verified conversion data"
+}
