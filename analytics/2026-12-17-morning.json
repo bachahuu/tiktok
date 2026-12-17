@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-17",
+  "observed_at": "2026-12-17T09:19:48+07:00",
+  "source": "Metricool",
+  "publication_today": "unverified_no_record",
+  "publication_yesterday": "unverified_no_record",
+  "account": {
+    "followers": 62,
+    "followers_date": "2026-12-13",
+    "account_likes_reported": 1575,
+    "account_likes_date": "2026-12-13",
+    "today_metrics": "unverified zero placeholders"
+  },
+  "posts": [
+    {
+      "date": "2026-12-14",
+      "id": "7719178154069232904",
+      "format": "PHOTO",
+      "views": 6,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "share_view": 0,
+      "average_watch_seconds": null,
+      "saves": null
+    },
+    {
+      "date": "2026-11-28",
+      "id": "7713211153438149908",
+      "format": "PHOTO",
+      "views": 525,
+      "likes": 8,
+      "comments": 1,
+      "shares": 8,
+      "share_view": 0.015238095238095238,
+      "average_watch_seconds": null,
+      "saves": null
+    },
+    {
+      "date": "2026-11-25",
+      "id": "7712071336792788245",
+      "format": "PHOTO",
+      "views": 533,
+      "likes": 15,
+      "comments": 2,
+      "shares": 9,
+      "share_view": 0.016885553470919325,
+      "average_watch_seconds": null,
+      "saves": null
+    },
+    {
+      "date": "2026-11-20",
+      "id": "7710080191149739282",
+      "format": "PHOTO",
+      "views": 153,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "share_view": 0,
+      "average_watch_seconds": null,
+      "saves": null
+    }
+  ],
+  "comparison": "No verified change versus Dec 16 evening; Dec 14 manual observation differs from Metricool; no new follower snapshot.",
+  "trend_source": "https://ads.tiktok.com/creative/creativeCenter/trends?region=VN",
+  "recommendation": "Keyboard cleanup before Christmas, organic; no verified commercial permissions or offer details.",
+  "production": "Three JPEG prototypes visually inspected; bitmap typography failed QA (diacritics and missing separator); no publication scheduled.",
+  "affiliate": "No new verified data"
+}
