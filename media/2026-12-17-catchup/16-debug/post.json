@@ -1,0 +1,13 @@
+{
+  "title": "Bug xuất hiện? Đừng sửa bừa.",
+  "caption": "Hai thói quen giúp mình debug có hướng: tái hiện lỗi trước, rồi chỉ thay đổi một thứ mỗi lần. Anh em có mẹo nào hay hơn? #ChaoIT #LapTrinh #Debug #DanIT",
+  "format": "PHOTO",
+  "source": "Original illustration and typography, Python Pillow, Unicode Noto Sans",
+  "media": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg"
+  ],
+  "qa": "Visually inspected 3-slide preview; verified JPEG dimensions 1080x1920",
+  "status": "prepared for catch-up on 2026-12-17"
+}
