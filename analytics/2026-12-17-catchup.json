@@ -54,5 +54,71 @@
     }
   ],
   "media_commit": "8e5d204029973456c98698e196ac19756d71b912",
-  "affiliate": "organic only, no affiliate link; no new verified conversion data"
+  "affiliate": "organic only, no affiliate link; no new verified conversion data",
+  "verification": {
+    "observed_at": "2026-12-17T23:55:27+07:00",
+    "source": "Metricool planner and TikTok post analytics",
+    "account": "@chaoit.vn",
+    "published_confirmed": 3,
+    "total": 3,
+    "analytics_row_count": 0,
+    "analytics_note": "Metricool post analytics query for December 17 returned no rows. Per-post metrics remain unavailable, not zero. Publication verified by explicit planner records and public TikTok URLs; TikTok playback was not independently inspected.",
+    "posts": [
+      {
+        "id": 472914839,
+        "status": "PUBLISHED",
+        "platform_post_id": "7720290992447999240",
+        "public_url": "https://www.tiktok.com/@chaoit.vn/video/7720290992447999240",
+        "evidence": "Metricool planner explicitly reports PUBLISHED and returns a corresponding TikTok ID and public link under @chaoit.vn",
+        "format": "PHOTO",
+        "media_count": 3,
+        "analytics": {
+          "status": "NOT_AVAILABLE",
+          "views": null,
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "saves": null,
+          "watch_time": null
+        }
+      },
+      {
+        "id": 472915217,
+        "status": "PUBLISHED",
+        "platform_post_id": "7720299698908613896",
+        "public_url": "https://www.tiktok.com/@chaoit.vn/video/7720299698908613896",
+        "evidence": "Metricool planner explicitly reports PUBLISHED and returns a corresponding TikTok ID and public link under @chaoit.vn",
+        "format": "PHOTO",
+        "media_count": 3,
+        "analytics": {
+          "status": "NOT_AVAILABLE",
+          "views": null,
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "saves": null,
+          "watch_time": null
+        }
+      },
+      {
+        "id": 472915352,
+        "status": "PUBLISHED",
+        "platform_post_id": "7720311669716487431",
+        "public_url": "https://www.tiktok.com/@chaoit.vn/video/7720311669716487431",
+        "evidence": "Metricool planner explicitly reports PUBLISHED and returns a corresponding TikTok ID and public link under @chaoit.vn",
+        "format": "PHOTO",
+        "media_count": 3,
+        "analytics": {
+          "status": "NOT_AVAILABLE",
+          "views": null,
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "saves": null,
+          "watch_time": null
+        }
+      }
+    ],
+    "corrective_action": "None needed; no additional post created."
+  }
 }
