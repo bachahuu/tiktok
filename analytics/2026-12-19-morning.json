@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-19",
+  "observed_at": "2026-12-19T05:39:34.509Z",
+  "source": "Metricool planner and automated task result",
+  "morning_run": "completed_without_media_or_scheduling",
+  "publication_gap_18": "unverified_no_record",
+  "analytics_18_19": "no rows returned; unknown, not zero",
+  "corrective_action": "Manually rendered original Unicode photo carousels; verified GitHub media and scheduled current day and next day as one-day buffer",
+  "media_commit": "2bef8d673c08885ba7a9f8a6893d6286ade237a5",
+  "posts": [
+    {
+      "id": 475515992,
+      "scheduled": "2026-12-19T13:15:00",
+      "provider": "tiktok",
+      "status": "PENDING",
+      "media_count": 3,
+      "auto_publish": true,
+      "privacy": "PUBLIC_TO_EVERYONE",
+      "auto_music": true,
+      "title": "Tổng kết năm 2026 của dân IT",
+      "public_url": null
+    },
+    {
+      "id": 475516048,
+      "scheduled": "2026-12-20T18:00:00",
+      "provider": "tiktok",
+      "status": "PENDING",
+      "media_count": 3,
+      "auto_publish": true,
+      "privacy": "PUBLIC_TO_EVERYONE",
+      "auto_music": true,
+      "title": "Máy tính bỗng chậm? Kiểm tra trước",
+      "public_url": null
+    }
+  ],
+  "affiliate": "organic; no affiliate links"
+}
