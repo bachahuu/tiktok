@@ -1,0 +1,24 @@
+{
+  "day": "2026-12-24",
+  "time": "18:00",
+  "timezone": "Asia/Bangkok",
+  "title": "Claude có gì trong hộp quà Noel?",
+  "caption": "Ngày 21/12, Anthropic công bố Claude Opus 5.6 và Sonnet 5.6. Sonnet 5.6 trở thành mô hình mặc định của gói miễn phí trên Claude.ai. Bạn sẽ thử với bài toán nào đầu tiên? 🎄 Tranh tạo bằng AI, lời thoại hư cấu. #ChaoIT #TinAI #Claude #Noel",
+  "source": {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "publisher": "Anthropic",
+    "date": "2026-12-21"
+  },
+  "format": "PHOTO",
+  "media": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "width": 1080,
+  "height": 1920,
+  "autoAddMusic": true,
+  "photoCoverIndex": 0,
+  "art": "Minh họa mới tạo bằng AI cho CHÁO IT."
+}
