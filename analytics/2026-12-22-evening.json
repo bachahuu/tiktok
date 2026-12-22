@@ -240,7 +240,7 @@
     }
   ],
   "planner": {
-    "checked_at": "2026-12-22T19:37:00+07:00",
+    "checked_at": "2026-12-22T19:52:15+07:00",
     "provider": "tiktok",
     "account": "@chaoit.vn",
     "status": "9 PENDING, one per day. Each is a scheduled photo carousel, not a confirmed future publication.",
@@ -251,7 +251,7 @@
     "privacy": "PUBLIC_TO_EVERYONE",
     "autoAddMusic": true,
     "photoCoverIndex": 0,
-    "qa": "16 new JPEGs, 1080x1920. Visual checks on exported contact sheets, then compared every file size and Git blob SHA. Rechecked media counts and captions on the existing entries in Metricool.",
+    "qa": "34 original JPEGs for 9 carousels. Checked all exported preview sheets for diacritics, contrast, layout and spelling. Verified 1080x1920 dimensions, Git blob SHA, sizes, pinned download URLs and manifest order. Re-read all 9 TikTok entries, checking 34 distinct media URLs, public privacy, music, current IDs, captions and times. No duplicate dates. Photos carry AI disclosure in the caption.",
     "slots": [
       {
         "day": "2026-12-23",
@@ -271,19 +271,19 @@
       },
       {
         "day": "2026-12-25",
-        "id": 478525777,
-        "photos": 3,
+        "id": 480398344,
+        "photos": 4,
         "status": "PENDING",
-        "folder": "media/queue-2026-12-21/2026-12-25-tabs",
-        "media_commit": "8ceb5aff2ee42dc764e71e6c13462aff40cd6f31"
+        "folder": "media/2026-12-25",
+        "media_commit": "dc52613b1f86f45e0836e560c86fb1832e703aa9"
       },
       {
         "day": "2026-12-26",
-        "id": 478526490,
+        "id": 480398693,
         "photos": 3,
         "status": "PENDING",
-        "folder": "media/queue-2026-12-21/2026-12-26-shortcuts",
-        "media_commit": "8ceb5aff2ee42dc764e71e6c13462aff40cd6f31"
+        "folder": "media/2026-12-26",
+        "media_commit": "dc52613b1f86f45e0836e560c86fb1832e703aa9"
       },
       {
         "day": "2026-12-27",
@@ -295,19 +295,19 @@
       },
       {
         "day": "2026-12-28",
-        "id": 478526216,
-        "photos": 3,
+        "id": 480398992,
+        "photos": 4,
         "status": "PENDING",
-        "folder": "media/queue-2026-12-21/2026-12-28-password",
-        "media_commit": "8ceb5aff2ee42dc764e71e6c13462aff40cd6f31"
+        "folder": "media/2026-12-28",
+        "media_commit": "dc52613b1f86f45e0836e560c86fb1832e703aa9"
       },
       {
         "day": "2026-12-29",
-        "id": 478526849,
+        "id": 480399216,
         "photos": 3,
         "status": "PENDING",
-        "folder": "media/queue-2026-12-21/2026-12-29-update",
-        "media_commit": "8ceb5aff2ee42dc764e71e6c13462aff40cd6f31"
+        "folder": "media/2026-12-29",
+        "media_commit": "dc52613b1f86f45e0836e560c86fb1832e703aa9"
       },
       {
         "day": "2026-12-30",
@@ -319,11 +319,11 @@
       },
       {
         "day": "2026-12-31",
-        "id": 478526655,
-        "photos": 3,
+        "id": 480399583,
+        "photos": 4,
         "status": "PENDING",
-        "folder": "media/queue-2026-12-21/2026-12-31-calendar",
-        "media_commit": "8ceb5aff2ee42dc764e71e6c13462aff40cd6f31"
+        "folder": "media/2026-12-31",
+        "media_commit": "dc52613b1f86f45e0836e560c86fb1832e703aa9"
       }
     ]
   },
@@ -349,5 +349,105 @@
       "27 Dec: Vietnamese developer survey",
       "30 Dec: year-end GitHub quiz"
     ]
-  }
+  },
+  "planner_history": [
+    {
+      "checked_at": "2026-12-22T19:37:00+07:00",
+      "provider": "tiktok",
+      "account": "@chaoit.vn",
+      "status": "9 PENDING, one per day. Each is a scheduled photo carousel, not a confirmed future publication.",
+      "hour": "18:00",
+      "timezone": "Asia/Bangkok",
+      "autoPublish": true,
+      "draft": false,
+      "privacy": "PUBLIC_TO_EVERYONE",
+      "autoAddMusic": true,
+      "photoCoverIndex": 0,
+      "qa": "16 new JPEGs, 1080x1920. Visual checks on exported contact sheets, then compared every file size and Git blob SHA. Rechecked media counts and captions on the existing entries in Metricool.",
+      "slots": [
+        {
+          "day": "2026-12-23",
+          "id": 480356045,
+          "photos": 4,
+          "status": "PENDING",
+          "folder": "media/2026-12-23",
+          "media_commit": "e1c966607869a4baf3bee8b8367fa24b17af61b9"
+        },
+        {
+          "day": "2026-12-24",
+          "id": 480374967,
+          "photos": 4,
+          "status": "PENDING",
+          "folder": "media/2026-12-24",
+          "media_commit": "dfe69dc6d5dd87fa2830d525059ce6163484ce70"
+        },
+        {
+          "day": "2026-12-25",
+          "id": 478525777,
+          "photos": 3,
+          "status": "PENDING",
+          "folder": "media/queue-2026-12-21/2026-12-25-tabs",
+          "media_commit": "8ceb5aff2ee42dc764e71e6c13462aff40cd6f31"
+        },
+        {
+          "day": "2026-12-26",
+          "id": 478526490,
+          "photos": 3,
+          "status": "PENDING",
+          "folder": "media/queue-2026-12-21/2026-12-26-shortcuts",
+          "media_commit": "8ceb5aff2ee42dc764e71e6c13462aff40cd6f31"
+        },
+        {
+          "day": "2026-12-27",
+          "id": 480375295,
+          "photos": 4,
+          "status": "PENDING",
+          "folder": "media/2026-12-27",
+          "media_commit": "dfe69dc6d5dd87fa2830d525059ce6163484ce70"
+        },
+        {
+          "day": "2026-12-28",
+          "id": 478526216,
+          "photos": 3,
+          "status": "PENDING",
+          "folder": "media/queue-2026-12-21/2026-12-28-password",
+          "media_commit": "8ceb5aff2ee42dc764e71e6c13462aff40cd6f31"
+        },
+        {
+          "day": "2026-12-29",
+          "id": 478526849,
+          "photos": 3,
+          "status": "PENDING",
+          "folder": "media/queue-2026-12-21/2026-12-29-update",
+          "media_commit": "8ceb5aff2ee42dc764e71e6c13462aff40cd6f31"
+        },
+        {
+          "day": "2026-12-30",
+          "id": 480375577,
+          "photos": 4,
+          "status": "PENDING",
+          "folder": "media/2026-12-30",
+          "media_commit": "dfe69dc6d5dd87fa2830d525059ce6163484ce70"
+        },
+        {
+          "day": "2026-12-31",
+          "id": 478526655,
+          "photos": 3,
+          "status": "PENDING",
+          "folder": "media/queue-2026-12-21/2026-12-31-calendar",
+          "media_commit": "8ceb5aff2ee42dc764e71e6c13462aff40cd6f31"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "at": "2026-12-22T19:52:15+07:00",
+      "scheduled": 9,
+      "distinct_dates": 9,
+      "distinct_images": 34,
+      "verified_published_today": 1,
+      "note": "Earlier queue references are archival. The current queue is in planner.slots. No further publication is needed on Dec 22."
+    }
+  ]
 }
