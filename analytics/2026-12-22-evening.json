@@ -1,0 +1,353 @@
+{
+  "date": "2026-12-22",
+  "observed_at": "2026-12-22T19:18:00+07:00",
+  "timezone": "Asia/Bangkok",
+  "source": "Metricool TikTok planner and account/post analytics. No direct TikTok Studio measurements.",
+  "period": "2026-11-01 through 2026-12-22 19:18 Asia/Bangkok",
+  "metrics": [
+    "TKEV07",
+    "TKEV08",
+    "TKEV12",
+    "TKEV13",
+    "TKEV14",
+    "TKEV15",
+    "TKPO01",
+    "TKPO03",
+    "TKPO05",
+    "TKPO07",
+    "TKPO08",
+    "TKPO09",
+    "TKPO10",
+    "TKPO13",
+    "TKPO15",
+    "TKPO22",
+    "TKPO23"
+  ],
+  "account": {
+    "latest_nonzero_followers_and_likes_date": "2026-12-20",
+    "followers": 65,
+    "account_likes": 1761,
+    "change_vs_2026_12_17": {
+      "followers": 0,
+      "account_likes": 77
+    },
+    "dec22_unconfirmed": {
+      "followers": null,
+      "new_followers": null,
+      "account_views": null,
+      "account_likes": null,
+      "account_comments": null,
+      "account_shares": null
+    },
+    "note": "Missing fields in the longer series and zeroes in the single day query. Current totals and watch time are unconfirmed."
+  },
+  "earlier_snapshot": "analytics/2026-12-20-morning.json",
+  "sample_size": 24,
+  "top_by_views_and_likes": {
+    "date": "2026-11-06",
+    "tiktok_id": "7705004631323184404",
+    "format": "PHOTO",
+    "views": 33498,
+    "likes": 1011,
+    "comments": 14,
+    "shares": 514,
+    "like_view_pct": 3.02,
+    "share_view_pct": 1.53,
+    "saves": null,
+    "avg_watch_time": null,
+    "full_watch_rate": null
+  },
+  "campaign_photos": [
+    {
+      "date": "2026-12-21",
+      "tiktok_id": "7721780486187568391",
+      "format": "PHOTO",
+      "views": 43,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "like_view_pct": 0,
+      "share_view_pct": 0,
+      "saves": null,
+      "avg_watch_time": null,
+      "full_watch_rate": null,
+      "age_hours_from_planner_slot": 20.8
+    },
+    {
+      "date": "2026-12-21",
+      "tiktok_id": "7721760771440381205",
+      "format": "PHOTO",
+      "views": 64,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "like_view_pct": 3.13,
+      "share_view_pct": 0,
+      "saves": null,
+      "avg_watch_time": null,
+      "full_watch_rate": null,
+      "age_hours_from_planner_slot": 22.1
+    },
+    {
+      "date": "2026-12-20",
+      "tiktok_id": "7721340392729431304",
+      "format": "PHOTO",
+      "views": 274,
+      "likes": 12,
+      "comments": 2,
+      "shares": 0,
+      "like_view_pct": 4.38,
+      "share_view_pct": 0,
+      "saves": null,
+      "avg_watch_time": null,
+      "full_watch_rate": null,
+      "age_hours_from_planner_slot": 49.3
+    },
+    {
+      "date": "2026-12-19",
+      "tiktok_id": "7720894794347695367",
+      "format": "PHOTO",
+      "views": 151,
+      "likes": 4,
+      "comments": 1,
+      "shares": 0,
+      "like_view_pct": 2.65,
+      "share_view_pct": 0,
+      "saves": null,
+      "avg_watch_time": null,
+      "full_watch_rate": null,
+      "age_hours_from_planner_slot": 78.1
+    },
+    {
+      "date": "2026-12-17",
+      "tiktok_id": "7720311669716487431",
+      "format": "PHOTO",
+      "views": 164,
+      "likes": 6,
+      "comments": 0,
+      "shares": 0,
+      "like_view_pct": 3.66,
+      "share_view_pct": 0,
+      "saves": null,
+      "avg_watch_time": null,
+      "full_watch_rate": null,
+      "age_hours_from_planner_slot": 115.8,
+      "delta_since_Dec20_0900": {
+        "views": 118,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "tiktok_id": "7720299698908613896",
+      "format": "PHOTO",
+      "views": 121,
+      "likes": 12,
+      "comments": 1,
+      "shares": 0,
+      "like_view_pct": 9.92,
+      "share_view_pct": 0,
+      "saves": null,
+      "avg_watch_time": null,
+      "full_watch_rate": null,
+      "age_hours_from_planner_slot": 116.6,
+      "delta_since_Dec20_0900": {
+        "views": 61,
+        "likes": 7,
+        "comments": 1,
+        "shares": 0
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "tiktok_id": "7720290992447999240",
+      "format": "PHOTO",
+      "views": 124,
+      "likes": 4,
+      "comments": 1,
+      "shares": 0,
+      "like_view_pct": 3.23,
+      "share_view_pct": 0,
+      "saves": null,
+      "avg_watch_time": null,
+      "full_watch_rate": null,
+      "age_hours_from_planner_slot": 117.3,
+      "delta_since_Dec20_0900": {
+        "views": 58,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "tiktok_id": "7719178154069232904",
+      "format": "PHOTO",
+      "views": 117,
+      "likes": 7,
+      "comments": 1,
+      "shares": 0,
+      "like_view_pct": 5.98,
+      "share_view_pct": 0,
+      "saves": null,
+      "avg_watch_time": null,
+      "full_watch_rate": null,
+      "age_hours_from_planner_slot": 189.2,
+      "delta_since_Dec20_0900": {
+        "views": 4,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      }
+    }
+  ],
+  "today": {
+    "date": "2026-12-22",
+    "id": 478524885,
+    "status": "PUBLISHED",
+    "evidence": "Metricool provider status with TikTok post ID and URL",
+    "url": "https://www.tiktok.com/@chaoit.vn/video/7722082926099270933",
+    "post_analytics": null
+  },
+  "notes": [
+    "Dec 17 photos at 22:00, 22:45 and 23:30 gained 58, 61 and 118 views respectively since Dec 20 at 09:00. Different observation times do not establish a sync fault.",
+    "On Dec 21, the 21:15 photo and the 22:30 photo had 64 and 43 views respectively before 24 hours. No direct comparison with the older November comic at the same age is available.",
+    "Use the original character-driven comic as a creative reference. Compare at similar ages around 24 and 72 hours, including shares/view and likes/view. The Dec 22 photo is published but has no post row in these queries."
+  ],
+  "commercial": "Organic posts only. No new verified conversion data.",
+  "rechecked_at": "2026-12-22T19:38:32+07:00",
+  "recheck": "Dec 14–22. Same eight campaign photos in metrics. No row yet for the Dec 22 photo.",
+  "publication_verification": [
+    {
+      "id": 478524682,
+      "slot": "2026-12-21T22:30:00+07:00",
+      "status": "PUBLISHED",
+      "url": "https://www.tiktok.com/@chaoit.vn/video/7721780486187568391"
+    },
+    {
+      "id": 478524885,
+      "slot": "2026-12-22T18:00:00+07:00",
+      "status": "PUBLISHED",
+      "url": "https://www.tiktok.com/@chaoit.vn/video/7722082926099270933"
+    },
+    {
+      "id": 478525095,
+      "slot": "2026-12-21T21:15:00+07:00",
+      "status": "PUBLISHED",
+      "url": "https://www.tiktok.com/@chaoit.vn/video/7721760771440381205"
+    }
+  ],
+  "planner": {
+    "checked_at": "2026-12-22T19:37:00+07:00",
+    "provider": "tiktok",
+    "account": "@chaoit.vn",
+    "status": "9 PENDING, one per day. Each is a scheduled photo carousel, not a confirmed future publication.",
+    "hour": "18:00",
+    "timezone": "Asia/Bangkok",
+    "autoPublish": true,
+    "draft": false,
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "autoAddMusic": true,
+    "photoCoverIndex": 0,
+    "qa": "16 new JPEGs, 1080x1920. Visual checks on exported contact sheets, then compared every file size and Git blob SHA. Rechecked media counts and captions on the existing entries in Metricool.",
+    "slots": [
+      {
+        "day": "2026-12-23",
+        "id": 480356045,
+        "photos": 4,
+        "status": "PENDING",
+        "folder": "media/2026-12-23",
+        "media_commit": "e1c966607869a4baf3bee8b8367fa24b17af61b9"
+      },
+      {
+        "day": "2026-12-24",
+        "id": 480374967,
+        "photos": 4,
+        "status": "PENDING",
+        "folder": "media/2026-12-24",
+        "media_commit": "dfe69dc6d5dd87fa2830d525059ce6163484ce70"
+      },
+      {
+        "day": "2026-12-25",
+        "id": 478525777,
+        "photos": 3,
+        "status": "PENDING",
+        "folder": "media/queue-2026-12-21/2026-12-25-tabs",
+        "media_commit": "8ceb5aff2ee42dc764e71e6c13462aff40cd6f31"
+      },
+      {
+        "day": "2026-12-26",
+        "id": 478526490,
+        "photos": 3,
+        "status": "PENDING",
+        "folder": "media/queue-2026-12-21/2026-12-26-shortcuts",
+        "media_commit": "8ceb5aff2ee42dc764e71e6c13462aff40cd6f31"
+      },
+      {
+        "day": "2026-12-27",
+        "id": 480375295,
+        "photos": 4,
+        "status": "PENDING",
+        "folder": "media/2026-12-27",
+        "media_commit": "dfe69dc6d5dd87fa2830d525059ce6163484ce70"
+      },
+      {
+        "day": "2026-12-28",
+        "id": 478526216,
+        "photos": 3,
+        "status": "PENDING",
+        "folder": "media/queue-2026-12-21/2026-12-28-password",
+        "media_commit": "8ceb5aff2ee42dc764e71e6c13462aff40cd6f31"
+      },
+      {
+        "day": "2026-12-29",
+        "id": 478526849,
+        "photos": 3,
+        "status": "PENDING",
+        "folder": "media/queue-2026-12-21/2026-12-29-update",
+        "media_commit": "8ceb5aff2ee42dc764e71e6c13462aff40cd6f31"
+      },
+      {
+        "day": "2026-12-30",
+        "id": 480375577,
+        "photos": 4,
+        "status": "PENDING",
+        "folder": "media/2026-12-30",
+        "media_commit": "dfe69dc6d5dd87fa2830d525059ce6163484ce70"
+      },
+      {
+        "day": "2026-12-31",
+        "id": 478526655,
+        "photos": 3,
+        "status": "PENDING",
+        "folder": "media/queue-2026-12-21/2026-12-31-calendar",
+        "media_commit": "8ceb5aff2ee42dc764e71e6c13462aff40cd6f31"
+      }
+    ]
+  },
+  "experiment": {
+    "hours_23_dec": [
+      {
+        "hourOfDay": 10,
+        "value": 1432
+      },
+      {
+        "hourOfDay": 12,
+        "value": 1359
+      },
+      {
+        "hourOfDay": 18,
+        "value": 1386
+      }
+    ],
+    "rationale": "Keep the current 18:00 slot to limit changes while comparing new illustrated stories. Best-time scores are not view counts.",
+    "formats": [
+      "23 Dec: fictional overnight support comic",
+      "24 Dec: illustrated Claude news",
+      "27 Dec: Vietnamese developer survey",
+      "30 Dec: year-end GitHub quiz"
+    ]
+  }
+}
