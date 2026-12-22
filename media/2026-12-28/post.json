@@ -1,0 +1,23 @@
+{
+  "day": "2026-12-28",
+  "time": "18:00",
+  "timezone": "Asia/Bangkok",
+  "title": "Một chìa mở cả ba rương",
+  "caption": "Nếu một mật khẩu bị lộ, còn tài khoản nào dùng chung với nó? Hãy dùng mật khẩu riêng cho từng tài khoản và bật xác minh hai bước khi được hỗ trợ. Tranh tạo bằng AI. #ChaoIT #BaoMat #DanIT #MeoIT",
+  "format": "PHOTO",
+  "media": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "width": 1080,
+  "height": 1920,
+  "autoAddMusic": true,
+  "photoCoverIndex": 0,
+  "art": "Minh họa mới tạo bằng AI cho CHÁO IT.",
+  "sources": [
+    "https://support.google.com/accounts/answer/32040?hl=vi",
+    "https://support.google.com/accounts/answer/185839?hl=vi"
+  ]
+}

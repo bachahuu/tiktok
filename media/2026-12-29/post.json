@@ -1,0 +1,21 @@
+{
+  "day": "2026-12-29",
+  "time": "18:00",
+  "timezone": "Asia/Bangkok",
+  "title": "Sắp thuyết trình mà máy đòi khởi động lại?",
+  "caption": "Đặt giờ hoạt động trên Windows 11 giúp hạn chế việc máy tự khởi động lại để cập nhật lúc bạn đang làm việc. Nhớ lưu file trước khi khởi động lại nhé. Bạn từng bị ngắt giữa buổi họp chưa? Tranh tạo bằng AI. #ChaoIT #Windows11 #MeoIT #DanIT",
+  "format": "PHOTO",
+  "media": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg"
+  ],
+  "width": 1080,
+  "height": 1920,
+  "autoAddMusic": true,
+  "photoCoverIndex": 0,
+  "art": "Minh họa mới tạo bằng AI cho CHÁO IT.",
+  "sources": [
+    "https://support.microsoft.com/vi-vn/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours"
+  ]
+}

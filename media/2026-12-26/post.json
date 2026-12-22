@@ -1,0 +1,21 @@
+{
+  "day": "2026-12-26",
+  "time": "18:00",
+  "timezone": "Asia/Bangkok",
+  "title": "Sao chép nhầm rồi, đoạn trước đâu?",
+  "caption": "Trên Windows, nhấn Win + V để xem các mục đã lưu trong lịch sử bảng tạm. Bật lần đầu chỉ giúp lưu từ đó về sau. Đừng lưu thông tin nhạy cảm nhé. Bạn hay dùng phím tắt nào nhất? Tranh tạo bằng AI. #ChaoIT #Windows #MeoIT #DanIT",
+  "format": "PHOTO",
+  "media": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg"
+  ],
+  "width": 1080,
+  "height": 1920,
+  "autoAddMusic": true,
+  "photoCoverIndex": 0,
+  "art": "Minh họa mới tạo bằng AI cho CHÁO IT.",
+  "sources": [
+    "https://support.microsoft.com/vi-vn/windows/apps/using-the-clipboard"
+  ]
+}
